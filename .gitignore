@@ -1,0 +1,9 @@
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.env
